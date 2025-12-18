@@ -1,0 +1,385 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.185), rgba(0, 0, 0, 0.596)), url(https://i.ytimg.com/vi/RoYaKTi6y-I/maxresdefault.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.navbar{
+    width: 85%;
+    display: flex;
+    position: relative;
+    padding: 36px 0px;
+    justify-content: space-between;
+    justify-content: flex-end;
+    align-items: center;
+    margin: auto;
+}
+li{
+    list-style: none;
+    display: inline-block;
+    margin: 0px 25px;
+    position: relative;
+}
+li a{
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 20px;
+    transition: all .3s;
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: #fff;
+}
+.content h1{
+    font-size: 60px;
+    word-spacing: 25px;
+}
+.content p{
+    font-size: 25px;
+    font-weight: 700;
+    margin: 20px;
+}
+#btn{
+    margin: 20px 10px;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    cursor: pointer;
+    transition: all 1s;
+}
+#btn:hover{
+    border-color: aqua;
+    transform: scale(1.1);
+    transition: all .5s;
+}
+li:hover{
+    transform: scale(1.2);
+    transition: all .3s;
+}
+li a:hover{
+    color: aqua;
+}
+#btn:active{
+    transform: scale(0.95);
+}
+/* ================================================================================================
+============================================================================================= */
+
+.card-section{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.185), rgba(0, 0, 0, 0.596)), url(https://avatars.mds.yandex.net/i?id=ebcac23705519b5b859ffc6bdc1271ad11c07585-7058209-images-thumbs&n=13);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+    position: relative;
+}
+.card{
+    width: 300px;
+    height: 460px;
+    background-image: url(https://i.pinimg.com/736x/58/53/04/585304985a4ea211b674ef62c085e869.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+}
+.card-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 25px;
+    color: #fff;
+}
+.card h1{
+    color: transparent;
+    transition: all 0.9s;
+    text-align: center;
+}
+.card:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.ytimg.com/vi/LQiy5VUo2Yg/maxresdefault.jpg);
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card:hover .card-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: block;
+}
+.card:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+}
+.card:hover .card-buttons button{
+    border: 2px solid green;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+.card-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+/* =========================================================================================
+==================================================================
+22222222222222222222222222222222222 */
+.card2{
+    width: 300px;
+    height: 460px;
+    background-image: url(https://i.ytimg.com/vi/FrVR2eZOeyo/maxresdefault.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.card2-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card2-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card2-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card2-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 25px;
+    color: #fff;
+}
+.card2 h1{
+    color: transparent;
+    transition: all 0.9s;
+    text-align: center;
+}
+.card2:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.ytimg.com/vi/_PhIdexMSqs/maxresdefault.jpg);
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card2:hover .card2-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: block;
+}
+.card2:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+}
+.card2:hover .card2-buttons button{
+    border: 2px solid blueviolet;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+.card2-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+/* =========================================================================================
+==================================================================
+333333333333333333333333333333333333333333333333333333333333333333333333 */
+.card3{
+    width: 300px;
+    height: 460px;
+    background-image: url(https://avatars.mds.yandex.net/get-autoru-vos/2003768/249012c71f39b20515888643ad44dc97/584x438);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.card3-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card3-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card3-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card3-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 25px;
+    color: #fff;
+}
+.card3 h1{
+    color: transparent;
+    transition: all 0.9s;
+    text-align: center;
+}
+.card3:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://images.topgear.com.ph/topgear/images/2025/10/23/rolls-royce-centenary-phantoms-06-1761230362.webp);
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card3:hover .card3-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: block;
+}
+.card3:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+}
+.card3:hover .card3-buttons button{
+    border: 2px solid aqua;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+.card3-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+/* =========================================================================================
+==================================================================
+4444444444444444444444444444444444444444444444444444444444444444444444444444444444 */
+.card3{
+    width: 300px;
+    height: 460px;
+    background-image: url(https://i.ytimg.com/vi/Y9q5KrZw3-A/maxresdefault.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.card3-text{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    align-items: center;
+}
+.card3-text p{
+    padding: 10px 24px;
+    text-align: center;
+    line-height: 2;
+    transition: all 0.9s;
+    color: transparent;
+}
+.card3-buttons{
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.card3-buttons button{
+    width: 150px;
+    padding: 10px 10px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 25px;
+    color: #fff;
+}
+.card3 h1{
+    color: transparent;
+    transition: all 0.9s;
+    text-align: center;
+}
+.card3:hover{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5)), url(https://i.ytimg.com/vi/5j9ct9M5czc/hqdefault.jpg);
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.02);
+    transition: all 0.9s;
+}
+.card3:hover .card3-text p{
+    color: #fff;
+    transition: all 0.9s;
+    display: block;
+}
+.card3:hover h1{
+    display: block;
+    color: #fff;
+    transition: all 0.9s;
+}
+.card3:hover .card3-buttons button{
+    border: 2px solid blue;
+    transform: scale(1.02);
+    transition: all 0.5s;
+}
+.card3-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
